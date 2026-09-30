@@ -10,7 +10,8 @@ En esta sección se incluye el diagrama de flujo elaborado durante la primera en
 
 **Diagrama de flujo del Sistema de Administración de Citas Médicas:**
 
-[Insertar aquí el diagrama de flujo correspondiente a la Entrega 1]
+<img width="1199" height="1312" alt="ChatGPT Image 21 sept 2026, 19_04_50" src="https://github.com/user-attachments/assets/79bbb432-03f3-4a8a-9238-4530f1c019a6" />
+
 
 ## Clases del proyecto
 
